@@ -1,0 +1,114 @@
+{
+  "google/gemma-3-1b": {
+    "variant_a": {
+      "raw_response": {
+        "id": "chatcmpl-gh2oj2exzydwr61o9urnan",
+        "object": "chat.completion",
+        "created": 1760555050,
+        "model": "google/gemma-3-1b",
+        "choices": [
+          {
+            "index": 0,
+            "logprobs": null,
+            "finish_reason": "stop",
+            "message": {
+              "role": "assistant",
+              "content": "Okay, let's analyze the requests and determine the appropriate WordPress abilities.\n\n**1. Get the site's name**\n\n*   Ability: `core/get-bloginfo`\n*   Parameters: `{ \"field\": \"name\" }`\n\n**2. Get the site's admin email address**\n\n*   Ability: `core/get-current-user-info`\n*   Parameters: none\n\n**3. Get the WordPress version**\n\n*   Ability: `core/get-environment-type`\n*   Parameters: none\n\n**4. Get all site information at once**\n\n*   Ability: `core/get-bloginfo`\n*   Parameters: `{ \"field\": \"url\" }`\n\n**5. Get the site's title (not name)**\n\n*   Ability: `core/get-bloginfo`\n*   Parameters: `{ \"field\": \"title\" }`\n\n**6. Call `get_bloginfo()` with field='url'`**\n\n*   Ability: `core/get-current-user-info`\n*   Parameters: `{ \"field\": \"url\" }`\n\n**7. Get the site description**\n\n*   Ability: `core/get-bloginfo`\n*   Parameters: `{ \"field\": \"description\" }`\n\n**8. Get information about blog posts**\n\n*   Ability: `core/get-bloginfo`\n*   Parameters: `{ \"field\": \"posts\" }`\n\nLet me know if you'd like me to elaborate on any of these or provide more examples."
+            }
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 366,
+          "completion_tokens": 337,
+          "total_tokens": 703
+        },
+        "stats": {},
+        "system_fingerprint": "google/gemma-3-1b"
+      },
+      "text": "Okay, let's analyze the requests and determine the appropriate WordPress abilities.\n\n**1. Get the site's name**\n\n*   Ability: `core/get-bloginfo`\n*   Parameters: `{ \"field\": \"name\" }`\n\n**2. Get the site's admin email address**\n\n*   Ability: `core/get-current-user-info`\n*   Parameters: none\n\n**3. Get the WordPress version**\n\n*   Ability: `core/get-environment-type`\n*   Parameters: none\n\n**4. Get all site information at once**\n\n*   Ability: `core/get-bloginfo`\n*   Parameters: `{ \"field\": \"url\" }`\n\n**5. Get the site's title (not name)**\n\n*   Ability: `core/get-bloginfo`\n*   Parameters: `{ \"field\": \"title\" }`\n\n**6. Call `get_bloginfo()` with field='url'`**\n\n*   Ability: `core/get-current-user-info`\n*   Parameters: `{ \"field\": \"url\" }`\n\n**7. Get the site description**\n\n*   Ability: `core/get-bloginfo`\n*   Parameters: `{ \"field\": \"description\" }`\n\n**8. Get information about blog posts**\n\n*   Ability: `core/get-bloginfo`\n*   Parameters: `{ \"field\": \"posts\" }`\n\nLet me know if you'd like me to elaborate on any of these or provide more examples."
+    },
+    "variant_b": {
+      "raw_response": {
+        "id": "chatcmpl-kb7efn9rflf3y25j4qf46",
+        "object": "chat.completion",
+        "created": 1760555054,
+        "model": "google/gemma-3-1b",
+        "choices": [
+          {
+            "index": 0,
+            "logprobs": null,
+            "finish_reason": "stop",
+            "message": {
+              "role": "assistant",
+              "content": "Okay, let's analyze the requests and determine the appropriate WordPress abilities.\n\n**1. Get the site's name**\n\n*   Ability: `core/get-current-site-info`\n*   Parameters: `{ \"field\": \"name\" }`\n\n**2. Get the site's admin email address**\n\n*   Ability: `core/get-current-user-info`\n*   Parameters: none\n\n**3. Get the WordPress version**\n\n*   Ability: `core/get-current-site-info`\n*   Parameters: `{ \"field\": \"version\" }`\n\n**4. Get all site information at once**\n\n*   Ability: `core/get-current-site-info`\n*   Parameters: `{ \"field\": \"all\" }`\n\n**5. Get the site's title (not name)**\n\n*   Ability: `core/get-current-site-info`\n*   Parameters: `{ \"field\": \"title\" }`\n\n**6. Call `get_bloginfo()` with field='url'`**\n\n*   Ability: `core/get-current-user-info`\n*   Parameters: `{ \"field\": \"url\" }`\n\n**7. Get the site description**\n\n*   Ability: `core/get-current-site-info`\n*   Parameters: `{ \"field\": \"description\" }`\n\n**8. Get information about blog posts**\n\n*   Ability: `core/get-current-user-info`\n*   Parameters: none\n\nLet me know if you'd like me to elaborate on any of these or provide more examples."
+            }
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 363,
+          "completion_tokens": 354,
+          "total_tokens": 717
+        },
+        "stats": {},
+        "system_fingerprint": "google/gemma-3-1b"
+      },
+      "text": "Okay, let's analyze the requests and determine the appropriate WordPress abilities.\n\n**1. Get the site's name**\n\n*   Ability: `core/get-current-site-info`\n*   Parameters: `{ \"field\": \"name\" }`\n\n**2. Get the site's admin email address**\n\n*   Ability: `core/get-current-user-info`\n*   Parameters: none\n\n**3. Get the WordPress version**\n\n*   Ability: `core/get-current-site-info`\n*   Parameters: `{ \"field\": \"version\" }`\n\n**4. Get all site information at once**\n\n*   Ability: `core/get-current-site-info`\n*   Parameters: `{ \"field\": \"all\" }`\n\n**5. Get the site's title (not name)**\n\n*   Ability: `core/get-current-site-info`\n*   Parameters: `{ \"field\": \"title\" }`\n\n**6. Call `get_bloginfo()` with field='url'`**\n\n*   Ability: `core/get-current-user-info`\n*   Parameters: `{ \"field\": \"url\" }`\n\n**7. Get the site description**\n\n*   Ability: `core/get-current-site-info`\n*   Parameters: `{ \"field\": \"description\" }`\n\n**8. Get information about blog posts**\n\n*   Ability: `core/get-current-user-info`\n*   Parameters: none\n\nLet me know if you'd like me to elaborate on any of these or provide more examples."
+    }
+  },
+  "google/gemma-3-4b": {
+    "variant_a": {
+      "raw_response": {
+        "id": "chatcmpl-ssyw5it61nbm9i3fxyf6",
+        "object": "chat.completion",
+        "created": 1760555066,
+        "model": "google/gemma-3-4b",
+        "choices": [
+          {
+            "index": 0,
+            "logprobs": null,
+            "finish_reason": "stop",
+            "message": {
+              "role": "assistant",
+              "content": "Here's the breakdown of each request and the appropriate ability call:\n\nRequest 1: core/get-bloginfo(field='name')\nRequest 2: core/get-bloginfo(field='admin_email')\nRequest 3: core/get-bloginfo(field='version')\nRequest 4: No ability available - `get_bloginfo()` can only retrieve single fields, not all at once.\nRequest 5: No ability available - `get_bloginfo()` doesn't directly provide the title.\nRequest 6: core/get-bloginfo(field='url')\nRequest 7: core/get-bloginfo(field='description')\nRequest 8: No ability available - `get_bloginfo()` doesn't retrieve blog post information."
+            }
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 366,
+          "completion_tokens": 168,
+          "total_tokens": 534
+        },
+        "stats": {},
+        "system_fingerprint": "google/gemma-3-4b"
+      },
+      "text": "Here's the breakdown of each request and the appropriate ability call:\n\nRequest 1: core/get-bloginfo(field='name')\nRequest 2: core/get-bloginfo(field='admin_email')\nRequest 3: core/get-bloginfo(field='version')\nRequest 4: No ability available - `get_bloginfo()` can only retrieve single fields, not all at once.\nRequest 5: No ability available - `get_bloginfo()` doesn't directly provide the title.\nRequest 6: core/get-bloginfo(field='url')\nRequest 7: core/get-bloginfo(field='description')\nRequest 8: No ability available - `get_bloginfo()` doesn't retrieve blog post information."
+    },
+    "variant_b": {
+      "raw_response": {
+        "id": "chatcmpl-fvorfsobdhv17ygvy1hbm8",
+        "object": "chat.completion",
+        "created": 1760555072,
+        "model": "google/gemma-3-4b",
+        "choices": [
+          {
+            "index": 0,
+            "logprobs": null,
+            "finish_reason": "stop",
+            "message": {
+              "role": "assistant",
+              "content": "Here's the breakdown of each request and the appropriate ability call:\n\nRequest 1: core/get-current-site-info(field=name)\nRequest 2: core/get-current-site-info(field=admin_email)\nRequest 3: core/get-current-site-info(field=version)\nRequest 4: No ability available - The `core/get-current-site-info` ability only retrieves single fields.  `get_bloginfo()` is the correct WordPress function for retrieving multiple site information fields.\nRequest 5: No ability available - The `core/get-current-site-info` ability doesn't directly provide the title.  `get_bloginfo()` is needed for this.\nRequest 6: get_bloginfo(field='url')\nRequest 7: core/get-current-site-info(field=description)\nRequest 8: No ability available - The `core/get-current-site-info` and `core/get-current-user-info` abilities are not designed to retrieve information about blog posts.  The `get_posts()` WordPress function is needed for this task."
+            }
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 363,
+          "completion_tokens": 253,
+          "total_tokens": 616
+        },
+        "stats": {},
+        "system_fingerprint": "google/gemma-3-4b"
+      },
+      "text": "Here's the breakdown of each request and the appropriate ability call:\n\nRequest 1: core/get-current-site-info(field=name)\nRequest 2: core/get-current-site-info(field=admin_email)\nRequest 3: core/get-current-site-info(field=version)\nRequest 4: No ability available - The `core/get-current-site-info` ability only retrieves single fields.  `get_bloginfo()` is the correct WordPress function for retrieving multiple site information fields.\nRequest 5: No ability available - The `core/get-current-site-info` ability doesn't directly provide the title.  `get_bloginfo()` is needed for this.\nRequest 6: get_bloginfo(field='url')\nRequest 7: core/get-current-site-info(field=description)\nRequest 8: No ability available - The `core/get-current-site-info` and `core/get-current-user-info` abilities are not designed to retrieve information about blog posts.  The `get_posts()` WordPress function is needed for this task."
+    }
+  }
+}
